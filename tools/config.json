@@ -1,0 +1,33 @@
+{
+ "n": 4936,
+ "name": "Functional Ceramics Organizer",
+ "function": "functional ceramics organizer with cards, collections, records and shared responsibilities",
+ "palette": "#ffd166",
+ "layout": "lamp",
+ "port": 49360,
+ "defaults": [
+  30.0,
+  7.5,
+  2.0,
+  8.0
+ ],
+ "result": [
+  22.5,
+  2.81,
+  23.5,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (ceramic pieces)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M36 34 h48 l-6 52 a8 8 0 0 1-8 7 H50 a8 8 0 0 1-8-7 Z M84 46 h8 a10 10 0 0 1 0 20 h-9 M30 106 h60\" fill=\"none\" stroke=\"#ffd166\" stroke-width=\"6\" stroke-linejoin=\"round\"/></svg>"
+}
